@@ -15,4 +15,4 @@ function describefunction(n) {
   console.log(result);
 }
 
-describefunction(2);
+describefunction(10 / 3);
