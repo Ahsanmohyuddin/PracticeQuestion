@@ -1,4 +1,5 @@
 function describefunction(n) {
+  console.log(n);
   let result = "";
   if (n > 0) {
     result = result + "Positive";
@@ -15,4 +16,4 @@ function describefunction(n) {
   console.log(result);
 }
 
-describefunction(10 / 3);
+describefunction(2);
