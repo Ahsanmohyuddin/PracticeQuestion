@@ -1,16 +1,18 @@
 function describefunction(n) {
+  let result = "";
   if (n > 0) {
-    console.log("Positive");
-  }
-  if (n == 0) {
-    console.log("Zero");
+    result = result + "Positive";
+  } else if (n === 0) {
+    result = result + "Zero";
   } else {
-    console.log("Negative");
+    result = result + "Negavtive";
   }
-  if (n % 2 == 0) {
-    console.log("Even Number");
+  if (n % 2 === 0) {
+    result = result + ", Even";
   } else {
-    console.log("Odd Numeber");
+    result = result + ", Odd";
   }
+  console.log(result);
 }
-describefunction(0);
+
+describefunction(2);
