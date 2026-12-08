@@ -16,4 +16,4 @@ function palindrome(n) {
   console.log("Palindrome", a);
 }
 
-palindrome(20002);
+palindrome(1213);
