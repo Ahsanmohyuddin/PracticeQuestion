@@ -1,12 +1,13 @@
 function sumDigits(n) {
   let num = n;
   let sum = 0;
-  let b = 0;
   //   while (num > 0) {
   sum = (num % 10) * 10;
-  b = (num % 10) + sum;
+  //30
   num = Math.floor(num / 10);
+  //45
   console.log(num);
+  b = (num % 10) + sum;
   //5+30
   c = b * 10;
   //c==350
@@ -19,4 +20,4 @@ function sumDigits(n) {
 }
 // }
 
-sumDigits(453);
+sumDigits(392);
