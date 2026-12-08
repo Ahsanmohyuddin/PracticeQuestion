@@ -1,3 +1,4 @@
+//Reverse String Printing
 function printPyramid(n) {
   for (let i = n; i >= 1; i--) {
     let space = "";

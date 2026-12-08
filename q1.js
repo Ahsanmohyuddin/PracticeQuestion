@@ -1,3 +1,4 @@
+// Negative Positive Zero And Whole Number Positive Negative
 function describefunction(n) {
   console.log(n);
   let result = "";

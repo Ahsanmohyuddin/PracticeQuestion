@@ -1,3 +1,4 @@
+//String Print
 function printPyramid(n) {
   for (let j = 1; j <= n; j++) {
     let space = "";
@@ -14,16 +15,3 @@ function printPyramid(n) {
   }
 }
 printPyramid(4);
-
-// function printPyramid(n) {
-//   let sum = " ";
-//   for (let i = 0; i < n; i++) {
-//     sum += "*";
-//     console.log(sum);
-
-//     // for (let j = 0; j < n - 2; j--) {
-//     //   sum -= " j ";
-//     // }
-//   }
-// }
-// printPyramid(4);
