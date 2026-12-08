@@ -1,15 +1,18 @@
 function printPyramid(n) {
-  for (let i = 1; i <= n; i++) {
+  for (let i = n; i >= 0; i--) {
     let space = "";
-    for (let j = 1; j <= n - i; j++) {
+    // console.log("1");
+    for (let j = n; j >= 0 + i; j--) {
       space += " ";
+      // console.log("2");
     }
     let steric = "";
-    for (let k = 1; k <= i * 2 - 1; k++) {
+    for (let k = n; k <= i * 2; k++) {
       steric += "*";
     }
     console.log(space, steric);
+    console.log(i);
   }
 }
 
-printPyramid(4);
+printPyramid(6);
