@@ -23,6 +23,9 @@ function secondLargest() {
     } else if (a[i] > a[i + 1]) {
       a[i + 1] = a[i];
     }
+
+
+    
   }
   console.log(a);
 }
