@@ -1,19 +1,16 @@
 // dynamic code
 function palindrome(n) {
-  let num = n;
-  let sum = 0;
+  let num = Math.abs(n);
   let a = 0;
   while (num > 0) {
-    sum = num % 10;
-    a = a * 10 + sum;
+    a = a * 10 + (num % 10);
     num = Math.floor(num / 10);
   }
   if (n === a) {
     console.log("true");
   } else {
-    console.log("nope");
+    console.log("false");
   }
-  console.log("Palindrome", a);
 }
 
-palindrome(1213);
+palindrome(121);
