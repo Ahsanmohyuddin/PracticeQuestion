@@ -15,21 +15,18 @@
 // secondLargest();
 
 function secondLargest() {
-  let a = [2, -343, 554];
-  let b = [];
+  let a = [2, -343, 55];
+  let large = [0];
   for (i = 0; i <= a.length - 1; i++) {
-    if (a[i] < a[i + 1]) {
-      a[i] = a[i + 1];
-    } else if (a[i] > a[i + 1]) {
-      a[i + 1] = a[i];
+    if (large < a[i]) {
+      large[0] = a[i];
+      // } else if (large > a[i]) {
+      //   a[i] = large;
+      // }
     }
-
-
-    
+    console.log(large);
   }
-  console.log(a);
 }
-
 secondLargest();
 
 // function secondLargest() {
@@ -40,7 +37,6 @@ secondLargest();
 //     console.log("1", b);
 //   } else if (a[1] > a[2]) {
 //     b[0] = a[1];
-//     console.log("2", b);
 //   }
 // }
 
