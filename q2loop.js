@@ -13,22 +13,23 @@ function bill(n) {
     let c = (sum / 100) * 10 + sum;
     return c;
   }
-  //   if (n >= 0 && n <= 100) {
-  //     console.log("a", res1);
-  //     res1;
-  //   }
-  //   if (n >= 101 && n <= 200) {
-  //     console.log("b", res2);
-  //     res2;
-  //   }
-  //   if (n >= 201 && n <= 300) {
-  //     res3;
-  //     console.log("c", res3);
-  //   }
-  //   if (n > 300) {
-  //     res3;
-  //     console.log("d", res4);
-  //   }
-  //   console.log(res1, res2, res3, res4, sum);
 }
 console.log(bill(750));
+
+//   if (n >= 0 && n <= 100) {
+//     console.log("a", res1);
+//     res1;
+//   }
+//   if (n >= 101 && n <= 200) {
+//     console.log("b", res2);
+//     res2;
+//   }
+//   if (n >= 201 && n <= 300) {
+//     res3;
+//     console.log("c", res3);
+//   }
+//   if (n > 300) {
+//     res3;
+//     console.log("d", res4);
+//   }
+//   console.log(res1, res2, res3, res4, sum);
