@@ -1,6 +1,6 @@
 function triangle(a, b, c) {
   if (a + b > c && a + c > b && b + c > a) {
-    if (a === b && b === c && a === c) {
+    if (a === b && b === c ) {
       console.log("Equilateral, Not right-angled");
     } else if (a === b || b === c || a === c) {
       if (a * a + b * b === c * c) console.log("Isosceles, Right-angled");

@@ -15,4 +15,5 @@ function bill(n) {
     return c;
   }
 }
-console.log(bill(350));
+console.log(bill(2500));
+//solve it using piece wise function

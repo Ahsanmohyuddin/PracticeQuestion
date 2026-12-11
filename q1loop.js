@@ -34,4 +34,4 @@ function data(month, year) {
   }
 }
 
-data(2, 2023);
+data(2, 1992);
