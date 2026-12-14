@@ -1,18 +1,21 @@
 function fibbonacci(n) {
-  let num = n;
-  let prev;
+  let prev = 0;
+  let newprev = 1;
   let sum = 0;
-  while (num < 5) {
-    prev = 0 + i;
-    sum += prev;
-    console.log(sum);
+  let count = 0;
+  for (i = 0; i <= n; i++) {
+    newfib = prev + newprev;
+    prev = newprev;
+    newprev = newfib;
+    console.log(newfib);
+    if (newfib % 2 === 0) {
+      sum += newfib;
+    }
+    if (newfib % 2 != 0) {
+      count++;
+    }
   }
+  console.log("Odd Count", count);
+  console.log("Even sum:", sum);
 }
-fibbonacci(5);
-
-// a=0
-// b=1
-// c=a+b=1
-// d=c+b=2
-// e=2+3=5;
-// f=3+5=8
+fibbonacci(9);
