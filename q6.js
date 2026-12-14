@@ -26,13 +26,15 @@ function isPrime(n) {
 
 function primeUpTo(a, b) {
   let count = 0;
+  let result = "";
   for (let j = a; j <= b; j++) {
     if (isPrime(j)) {
       count++;
-      console.log(j);
+      result = result + " " + j;
     }
   }
+  console.log(result);
   console.log("Count:", count);
 }
 
-console.log(primeUpTo(24, 28));
+primeUpTo(24, 26);

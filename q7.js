@@ -1,1 +1,1 @@
-function collatz() {}
+function marks(n) {}
