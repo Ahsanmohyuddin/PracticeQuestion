@@ -7,7 +7,7 @@ function marks() {
   let m;
   let a = 0;
   while (m != -1) {
-    m = Number(prompt("Enter the marks:"));
+    m = Number(prompt());
     if (m >= 0 && m <= 100) {
       sum += m;
       a++;
