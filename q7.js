@@ -1,27 +1,37 @@
-function marks(n) {
+const prompt = require("prompt-sync")();
+function marks() {
   let large = 1;
-  let small = n;
+  let small = 100;
   let count = 0;
-  if (n < 0 || n < 100) {
-    if (large < n) {
-      large = n;
-    }
-    // if (small > n) {
-    //   small = n;
-    // }
-    if (n <= 40) {
-      count++;
+  let sum = 0;
+  let m;
+  let a = 0;
+  while (m != -1) {
+    m = Number(prompt("Enter the marks:"));
+    if (m >= 0 && m <= 100) {
+      sum += m;
+      a++;
+      if (large < m) {
+        large = m;
+      }
+      if (small > m) {
+        small = m;
+      }
+      if (m <= 40) {
+        count++;
+      }
+    } else if (m > 100 || m < -1) {
+      console.log("Invalid Number");
     }
   }
-  // console.log("Smallest Marks", small, n);
-  console.log("Highest Marks:", large);
-  console.log("Failed Students", count);
+  if (sum > 0) {
+    console.log("Smallest Marks", small);
+    console.log("Highest Marks:", large);
+    console.log("Failed Students", count);
+    console.log("Average Marks", sum / a);
+  } else {
+    console.log("No Data");
+  }
 }
-const prompt = require("prompt-sync")();
-let mark;
-while (mark != -1) {
-  mark = Number(prompt("Enter the marks:"));
-  n++;
-}
-console.log("Terminate ");
-marks(mark);
+
+marks();
