@@ -26,3 +26,5 @@ function armupto(a, b) {
 }
 
 armupto(100, 999);
+
+//is code ko mjhy abhi power 2 power 3 power 4 ky liye optimized krna hai
