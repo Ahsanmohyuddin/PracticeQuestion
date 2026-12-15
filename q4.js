@@ -1,18 +1,28 @@
-function arms(n) {
+function isArms(n) {
   orig = n;
   sum = 0;
   while (n > 0) {
     b = n % 10;
     a = b * b * b;
-    n = Math.floor(n / 10);
     sum += a;
+    n = Math.floor(n / 10);
   }
-  console.log(sum);
   if (orig === sum) {
-    console.log("Number is Armstrong");
-  } else {
-    console.log("Number is Not Armstrong");
+    return true;
   }
+  return false;
 }
 
-arms(407);
+// console.log(isArms(153));
+
+function armupto(a, b) {
+  let result = "";
+  for (j = a; j <= b; j++) {
+    if (isArms(j)) {
+      result = result + " " + j;
+    }
+  }
+  console.log(result);
+}
+
+armupto(100, 999);
