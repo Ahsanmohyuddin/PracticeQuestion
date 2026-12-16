@@ -3,19 +3,22 @@ function gcd(a, b) {
   f = a;
   e = b;
   while (r > 0) {
-    console.log("Gcd", r);
     a = b;
     b = r;
     q = Math.floor(a / b);
     r = a % b;
     a = b * q + r;
-    // console.log(b, q);
   }
-  console.log(b, q);
-  let gcd = b % q;
-  console.log("Gcd:", gcd);
-  let lcm = (f * e) / gcd;
-  console.log(lcm);
+  if (b % q === 0) {
+    console.log("GCD:", b);
+    let lcm = (f * e) / b;
+    console.log("LCM:", lcm);
+  } else {
+    let gcd = b % q;
+    console.log("GCD:", gcd);
+    let lcm = (f * e) / gcd;
+    console.log("LCM:", lcm);
+  }
 }
 
-gcd(3768, 1701);
+gcd(13, 7);
