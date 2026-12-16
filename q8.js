@@ -34,15 +34,35 @@ function digit(n) {
       nine++;
     }
   }
-  console.log("0:", zero);
-  console.log("1:", one);
-  console.log("2:", two);
-  console.log("3:", three);
-  console.log("4:", four);
-  console.log("5:", five);
-  console.log("6:", six);
-  console.log("7:", seven);
-  console.log("8:", eight);
-  console.log("9:", nine);
+  if (zero > 0) {
+    console.log("0:", zero);
+  }
+  if (one > 0) {
+    console.log("1:", one);
+  }
+  if (two > 0) {
+    console.log("2:", two);
+  }
+  if (three > 0) {
+    console.log("3:", three);
+  }
+  if (four > 0) {
+    console.log("4:", four);
+  }
+  if (five > 0) {
+    console.log("5:", five);
+  }
+  if (six > 0) {
+    console.log("6:", six);
+  }
+  if (seven > 0) {
+    console.log("7:", seven);
+  }
+  if (eight > 0) {
+    console.log("8:", eight);
+  }
+  if (nine > 0) {
+    console.log("9:", nine);
+  }
 }
-digit(123333);
+digit(99999999999);
