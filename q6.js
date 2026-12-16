@@ -9,11 +9,10 @@ function isPrime(n) {
   }
   return true;
 }
-
 function primeUpTo(a) {
   let result = "";
   let j = 2;
-  while (a > 7) {
+  while (a > 1) {
     if (isPrime(j)) {
       if (a % j === 0) {
         a = a / j;
@@ -25,5 +24,4 @@ function primeUpTo(a) {
   }
   console.log(result);
 }
-
 primeUpTo(84);
