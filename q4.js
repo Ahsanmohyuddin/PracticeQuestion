@@ -1,5 +1,6 @@
 function isArms(n) {
   let orig = n;
+  let c = n;
   let sum = 0;
   let digits = 0;
   let a = orig;
@@ -7,23 +8,29 @@ function isArms(n) {
     digits++;
     n = Math.floor(n / 10);
   }
+
   n = orig;
-  while (orig > 0) {
+  while (orig < 0) {
     b = orig % 10;
     a = b ** digits;
     sum += a;
     n = Math.floor(orig / 10);
   }
-}
-
-function armupto(a, b) {
-  let result = "";
-  for (j = a; j <= b; j++) {
-    if (isArms(j)) {
-      result = result + " " + j;
-    }
+  if (sum === c) {
+    return true;
   }
-  console.log(result);
+  return false;
 }
+console.log(isArms(153));
 
-armupto(1, 500);
+// function armupto(a, b) {
+//   let result = "";
+//   for (j = a; j <= b; j++) {
+//     if (isArms(j)) {
+//       result = result + " " + j;
+//     }
+//   }
+//   console.log(result);
+// }
+
+// armupto(1, 500);
