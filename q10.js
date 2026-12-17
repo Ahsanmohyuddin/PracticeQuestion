@@ -9,7 +9,7 @@ function atm() {
     console.log("4 = Exit:", Balance);
   } else {
     while (x > 0) {
-      console.log("Attempts Left", X);
+      console.log("Attempts Left", x);
       x--;
     }
   }
