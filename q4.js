@@ -8,29 +8,28 @@ function isArms(n) {
     digits++;
     n = Math.floor(n / 10);
   }
-
   n = orig;
-  while (orig < 0) {
-    b = orig % 10;
+  while (n > 0) {
+    b = n % 10;
     a = b ** digits;
     sum += a;
-    n = Math.floor(orig / 10);
+    n = Math.floor(n / 10);
   }
-  if (sum === c) {
+  if (sum === orig) {
     return true;
+  } else {
+    return false;
   }
-  return false;
 }
-console.log(isArms(153));
 
-// function armupto(a, b) {
-//   let result = "";
-//   for (j = a; j <= b; j++) {
-//     if (isArms(j)) {
-//       result = result + " " + j;
-//     }
-//   }
-//   console.log(result);
-// }
+function armupto(a, b) {
+  let result = "";
+  for (j = a; j <= b; j++) {
+    if (isArms(j)) {
+      result = result + " " + j;
+    }
+  }
+  console.log(result);
+}
 
-// armupto(1, 500);
+armupto(1, 500);

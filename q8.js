@@ -1,4 +1,8 @@
 function digit(n) {
+  if (n === 0) {
+    console.log("0:", 1);
+    return;
+  }
   let zero = 0,
     one = 0,
     two = 0,
@@ -10,10 +14,12 @@ function digit(n) {
     eight = 0,
     nine = 0;
   while (n > 0) {
+    console.log(n);
     dig = n % 10;
     n = Math.floor(n / 10);
     if (dig === 0) {
       zero++;
+      console.log("aaa", zero);
     } else if (dig === 1) {
       one++;
     } else if (dig === 2) {
@@ -65,4 +71,4 @@ function digit(n) {
     console.log("9:", nine);
   }
 }
-digit(1234567890);
+digit(0);
