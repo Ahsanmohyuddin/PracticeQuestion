@@ -3,7 +3,7 @@ function count(n) {
   m = Number(prompt());
   let large = m;
   let second = large;
-  for (i = 1; i <= n; i++) {
+  for (i = 1; i < n; i++) {
     m = Number(prompt());
     if (large < m) {
       second = large;

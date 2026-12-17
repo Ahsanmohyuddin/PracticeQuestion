@@ -1,9 +1,6 @@
 function deci(n) {
-  dividend = n;
-  divisor = 2;
-  b = "";
-  count = 0;
-  zero = 0;
+  let b = "";
+  let count = 0;
   while (n >= 1) {
     qoutient = Math.floor(n / 2);
     remainder = n % 2;
@@ -16,4 +13,4 @@ function deci(n) {
   console.log("Binary:", Number(b));
   console.log("Ones:", count);
 }
-deci(25);
+deci(0);

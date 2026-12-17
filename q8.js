@@ -65,4 +65,4 @@ function digit(n) {
     console.log("9:", nine);
   }
 }
-digit(99999999999);
+digit(1234567890);

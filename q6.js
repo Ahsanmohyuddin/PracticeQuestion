@@ -11,17 +11,18 @@ function isPrime(n) {
 }
 function primeUpTo(a) {
   let result = "";
-  let j = 2;
-  while (a > 7) {
-    if (isPrime(j)) {
-      if (a % j === 0) {
-        a = a / j;
-        result = result + " Divided by:" + j + " " + a;
-      } else {
-        j++;
+  let j = 1;
+  while (a > 1) {
+    if (isPrime(j) && a % j === 0) {
+      result += j;
+      a = a / j;
+      if (a > 1) {
+        result += " x ";
       }
+    } else {
+      j++;
     }
   }
-  console.log(result, a);
+  console.log(result);
 }
 primeUpTo(84);

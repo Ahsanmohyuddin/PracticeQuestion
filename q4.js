@@ -14,7 +14,6 @@ function isArms(n) {
   if (orig === sum || digits === 1) {
     return true;
   }
-
   return false;
 }
 
