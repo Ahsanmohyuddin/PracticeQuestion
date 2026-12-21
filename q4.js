@@ -32,4 +32,4 @@ function armupto(a, b) {
   console.log(result);
 }
 
-armupto(1, 500);
+armupto(9474, 9474);

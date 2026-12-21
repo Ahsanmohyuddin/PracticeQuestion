@@ -39,10 +39,10 @@ function atm() {
       }
 
       if (n === 1) {
-        if (Balance >= 5000) {
+        if (Balance > 5000) {
           console.log("Balance is Avaiable:", Balance);
         } else {
-          console.log("Balance is Insufficient:", Balance);
+          console.log("Balance is Low", Balance);
         }
       }
       if (n === 2) {
@@ -54,23 +54,21 @@ function atm() {
           console.log("Deposited Amount", deposit);
           Balance += deposit;
         } else {
-          console.log("Invalid Amount Value cant less less Than 0");
+          console.log("Invalid Amount");
         }
       }
       if (n === 3) {
         withdraw = 0;
         console.log("Enter the amount u want to Withdraw");
         withdraw = Number(prompt());
-        if (withdraw % 100 === 0 && withdraw < Balance) {
+        if (withdraw % 100 === 0 && withdraw <= Balance && withdraw > 0) {
           console.log("Withdraw:", withdraw);
           Balance -= withdraw;
         } else if (withdraw % 100 != 0) {
           console.log("WithDraw Must be a Multiple of 100");
-        } else if (withdraw > Balance) {
-          console.log("Balance is Insufficient ");
         } else {
-          console.log("Enter the Correct Information");
-        }
+          console.log("Balance is Insufficient ");
+        } 
       }
       if (n === 4) {
         console.log("Thank You");
