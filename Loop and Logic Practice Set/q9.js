@@ -8,10 +8,10 @@ function pyramid(n) {
     for (k = 0; k <= i; k++) {
       space += num + " ";
       num = (num * (i - k)) / (k + 1);
-    //   console.log(num);
+      //   console.log(num);
     }
     console.log(space);
   }
 }
 
-pyramid(5);
+pyramid(7);

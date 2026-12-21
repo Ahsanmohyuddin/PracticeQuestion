@@ -1,36 +1,34 @@
-function pyramid(n) {
-  for (i = 1; i <= n; i++) {
-    let space = "";
-    for (j = 1; j <= n - i; j++) {
-      space += " ";
-    }
-    let num = "";
-
-    for (k = 1; k <= i * 2 - 1; k++) {
-      if (k === 1 || k === i * 2 - 1) {
-        num += "*";
-      } else {
-        num += " ";
-      }
-    }
-    console.log(space + num);
+let arr = [4, 8, 15, 16, 23, 42];
+function sum(arr) {
+  let sum = 0;
+  let n = 0;
+  for (i = 0; i < arr.length; i++) {
+    n = arr[i];
+    sum += n;
   }
-  for (i = n - 1; i >= 1; i--) {
-    let space = "";
-    for (j = 1; j <= n - i; j++) {
-      space += " ";
-    }
-    let num = "";
-
-    for (k = 1; k <= i * 2 - 1; k++) {
-      if (k === 1 || k === i * 2 - 1) {
-        num += "*";
-      } else {
-        num += " ";
-      }
-    }
-    console.log(space + num);
-  }
+  return sum;
 }
-
-pyramid(3);
+function average(arr) {
+  let sum = 0;
+  let n = 0;
+  let count = 0;
+  for (i = 0; i < arr.length; i++) {
+    count++;
+    n = arr[i];
+    sum += n;
+  }
+  return sum / count;
+}
+function average(arr) {
+  let sum = 0;
+  let n = 0;
+  let count = 0;
+  for (i = 0; i < arr.length; i++) {
+    count++;
+    n = arr[i];
+    sum += n;
+  }
+  return sum / count;
+}
+// console.log("Sum:",sum(arr));
+// console.log("Average:",average(arr));
