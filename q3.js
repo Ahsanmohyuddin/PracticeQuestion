@@ -1,15 +1,12 @@
 let arr = [1, 2, 3, 4, 5];
 function reverseinPalce(arr) {
   k = 2;
+  n = arr.length - 1;
+  last = arr[n - 1];
 
-  //   for (i = 0; i <= arr.length - 1; i++) {
-  temp = arr[0];
-  arr[0] = arr[4];
+  for (i = 0; i <= 1; i++) {
 
-  arr[1] = temp;
-
-  //   arr[i] = arr[i + 1];
-  //   }
+  }
   console.log("After:", arr);
 }
 reverseinPalce(arr);
