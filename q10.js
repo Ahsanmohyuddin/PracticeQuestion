@@ -79,4 +79,4 @@ function atm() {
   }
 }
 
-atm();
+atm(asd);
