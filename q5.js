@@ -1,5 +1,5 @@
 arr = [2, 3, 4, 1, 2, 2, 3, 4, 3, 2, 1];
-function digit(arr) {
+function countof(arr) {
   let zero = 0,
     one = 0,
     two = 0,
@@ -10,8 +10,9 @@ function digit(arr) {
     seven = 0,
     eight = 0,
     nine = 0;
-  for (i = 0; i < arr.lenght - 1; i++) {
-    arr[i] = dig;
+  for (i = 0; i < arr.length - 1; i++) {
+    dig = arr[i];
+
     if (dig === 0) {
       zero++;
     } else if (dig === 1) {
@@ -65,4 +66,5 @@ function digit(arr) {
     console.log("9:", nine);
   }
 }
+
 digit(arr);
