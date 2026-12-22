@@ -1,4 +1,6 @@
-arr = [2, 3, 4, 1, 2, 2, 3, 4, 3, 2, 1];
+arr = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 2, 1, 1, 1, 3, 4, 9];
+let maxCount = 0;
+let mostFrequent = arr[0];
 function countof(arr) {
   let zero = 0,
     one = 0,
@@ -12,7 +14,9 @@ function countof(arr) {
     nine = 0;
   for (i = 0; i < arr.length - 1; i++) {
     dig = arr[i];
-
+  }
+  for (i = 0; i < arr.length - 1; i++) {
+    dig = arr[i];
     if (dig === 0) {
       zero++;
     } else if (dig === 1) {
@@ -37,34 +41,34 @@ function countof(arr) {
   }
   if (zero > 0) {
     console.log("0:", zero);
-  }
-  if (one > 0) {
-    console.log("1:", one);
-  }
-  if (two > 0) {
-    console.log("2:", two);
-  }
-  if (three > 0) {
-    console.log("3:", three);
-  }
-  if (four > 0) {
-    console.log("4:", four);
-  }
-  if (five > 0) {
-    console.log("5:", five);
-  }
-  if (six > 0) {
-    console.log("6:", six);
-  }
-  if (seven > 0) {
-    console.log("7:", seven);
-  }
-  if (eight > 0) {
-    console.log("8:", eight);
-  }
-  if (nine > 0) {
-    console.log("9:", nine);
+
+    if (one > 0) {
+      console.log("1:", one);
+    }
+    if (two > 0) {
+      console.log("2:", two);
+    }
+    if (three > 0) {
+      console.log("3:", three);
+    }
+    if (four > 0) {
+      console.log("4:", four);
+    }
+    if (five > 0) {
+      console.log("5:", five);
+    }
+    if (six > 0) {
+      console.log("6:", six);
+    }
+    if (seven > 0) {
+      console.log("7:", seven);
+    }
+    if (eight > 0) {
+      console.log("8:", eight);
+    }
+    if (nine > 0) {
+      console.log("9:", nine);
+    }
   }
 }
-
-digit(arr);
+countof(arr);
