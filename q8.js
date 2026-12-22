@@ -1,12 +1,12 @@
 a = [2, 7, 4, 5, 1, 3];
-k = 6;
+target = 6;
 count = 0;
-function mergeSorted(a) {
+function findPairs(a, target) {
   for (j = 0; j < a.length - 1; j++) {
     for (i = j; i < a.length; i++) {
-      console.log(a[j], "+", a[i]);
-      if (a[j] + a[i] === k) {
-        // console.log(a[j], "+", a[i]);
+      //   console.log(a[j], "+", a[i]);
+      if (a[j] + a[i] === target) {
+        console.log(a[j], "+", a[i]);
         count++;
       } else {
         continue;
@@ -16,4 +16,4 @@ function mergeSorted(a) {
   console.log("Pairs:", count);
 }
 
-mergeSorted(a);
+findPairs(a, target);
