@@ -1,5 +1,5 @@
 arr = [1, 1, 1, 2, 3, 4, 5];
-let maxCount = 0;
+let maxCount = 1;
 let mostFrequent = arr[0];
 function countof(arr) {
   let zero = 0,
@@ -12,11 +12,12 @@ function countof(arr) {
     seven = 0,
     eight = 0,
     nine = 0;
-  for (k = 0; k < arr.lenght - 1; k++) {
-    console.log(maxCount);
-    for (j = k + 1; j < arr.lenght - 1; j++) {
+  for (k = 0; k < arr.length; k++) {
+    console.log("MaxCount", arr[k]);
+    for (j = 1; j < arr.length - 1; j++) {
       if (arr[k] === arr[j]) {
         maxCount++;
+        console.log(arr[k], arr[j], "MaxCount", maxCount);
       }
     }
   }
