@@ -1,17 +1,16 @@
-a = [16, 17, 4, 3, 5, 2];
-function leaders(a) {
-  for (j = 0; j < a.length; j++) {
+function leaders(arr) {
+  let leaderArray = [];
+  for (j = 0; j < arr.length; j++) {
     let isleader = true;
-    for (i = j + 1; i < a.length; i++) {
+    for (i = j + 1; i < arr.length; i++) {
       //   console.log("Strong Number", a[j], a[i]);
-      if (a[j] <= a[i]) {
+      if (arr[i] >= arr[j]) {
         isleader = false;
         break;
       }
     }
-    if (isleader) {
-      console.log("Leader:", a[j]);
-    }
+    if (isleader) leaderArray.push(arr[j]);
   }
+  return leaderArray;
 }
-leaders(a);
+console.log(leaders([17, 5 , 4, 3, 2 , 1]));

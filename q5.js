@@ -1,4 +1,4 @@
-arr = [1, 1, 1, 2, 3, 4, 5, 6, 9];
+arr = [1, 1, 1, 2, 3, 4, 5];
 let maxCount = 0;
 let mostFrequent = arr[0];
 function countof(arr) {
@@ -12,63 +12,70 @@ function countof(arr) {
     seven = 0,
     eight = 0,
     nine = 0;
-  for (i = 0; i < arr.length - 1; i++) {
-    dig = arr[i];
-  }
-  for (i = 0; i < arr.length - 1; i++) {
-    dig = arr[i];
-    if (dig === 0) {
-      zero++;
-    } else if (dig === 1) {
-      one++;
-    } else if (dig === 2) {
-      two++;
-    } else if (dig === 3) {
-      three++;
-    } else if (dig === 4) {
-      four++;
-    } else if (dig === 5) {
-      five++;
-    } else if (dig === 6) {
-      six++;
-    } else if (dig === 7) {
-      seven++;
-    } else if (dig === 8) {
-      eight++;
-    } else if (dig === 9) {
-      nine++;
+  for (k = 0; k < arr.lenght - 1; k++) {
+    console.log(maxCount);
+    for (j = k + 1; j < arr.lenght - 1; j++) {
+      if (arr[k] === arr[j]) {
+        maxCount++;
+      }
     }
   }
-  if (zero > 0) {
-    console.log("0:", zero);
 
-    if (one > 0) {
-      console.log("1:", one);
-    }
-    if (two > 0) {
-      console.log("2:", two);
-    }
-    if (three > 0) {
-      console.log("3:", three);
-    }
-    if (four > 0) {
-      console.log("4:", four);
-    }
-    if (five > 0) {
-      console.log("5:", five);
-    }
-    if (six > 0) {
-      console.log("6:", six);
-    }
-    if (seven > 0) {
-      console.log("7:", seven);
-    }
-    if (eight > 0) {
-      console.log("8:", eight);
-    }
-    if (nine > 0) {
-      console.log("9:", nine);
-    }
-  }
+  // for (i = 0; i < arr.length - 1; i++) {
+  //   dig = arr[i];
+
+  //   if (dig === 0) {
+  //     zero++;
+  //   } else if (dig === 1) {
+  //     one++;
+  //   } else if (dig === 2) {
+  //     two++;
+  //   } else if (dig === 3) {
+  //     three++;
+  //   } else if (dig === 4) {
+  //     four++;
+  //   } else if (dig === 5) {
+  //     five++;
+  //   } else if (dig === 6) {
+  //     six++;
+  //   } else if (dig === 7) {
+  //     seven++;
+  //   } else if (dig === 8) {
+  //     eight++;
+  //   } else if (dig === 9) {
+  //     nine++;
+  //   }
+  // }
+  // if (zero > 0) {
+  //   console.log("0:", zero);
+  // }
+  // if (one > 0) {
+  //   console.log("1:", one);
+  // }
+  // if (two > 0) {
+  //   console.log("2:", two);
+  // }
+  // if (three > 0) {
+  //   console.log("3:", three);
+  // }
+  // if (four > 0) {
+  //   console.log("4:", four);
+  // }
+  // if (five > 0) {
+  //   console.log("5:", five);
+  // }
+  // if (six > 0) {
+  //   console.log("6:", six);
+  // }
+  // if (seven > 0) {
+  //   console.log("7:", seven);
+  // }
+  // if (eight > 0) {
+  //   console.log("8:", eight);
+  // }
+  // if (nine > 0) {
+  //   console.log("9:", nine);
+  // }
 }
+
 countof(arr);
