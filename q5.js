@@ -1,4 +1,4 @@
-arr = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 2, 1, 1, 1, 3, 4, 9];
+arr = [1, 1, 1, 2, 3, 4, 5, 6, 9];
 let maxCount = 0;
 let mostFrequent = arr[0];
 function countof(arr) {
