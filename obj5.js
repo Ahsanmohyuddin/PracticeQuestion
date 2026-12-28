@@ -4,17 +4,17 @@ let students = [
   { name: "Usman", age: 21 },
 ];
 
-// for (let i = 0; i < students.length; i++) {
-//   console.log(students[i].age);
-// }
+for (let i = 0; i < students.length; i++) {
+  console.log(students[i].age);
+}
 
-// students.forEach(function (student) {
-//   console.log(student.age);
-// });
+students.forEach(function (student) {
+  console.log(student.age);
+});
 
-// students.forEach(function (student) {
-//   console.log(student.name);
-// });
+students.forEach(function (student) {
+  console.log(student.name);
+});
 
 let name = students.map(function (student) {
   return student.name;

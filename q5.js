@@ -1,6 +1,4 @@
-arr = [2, 3, 2, 5, 3, 2];
-let maxCount = 1;
-let mostFrequent = arr[0];
+arr = [4, 6, 6, 4];
 function countof(arr) {
   let zero = 0,
     one = 0,
@@ -13,7 +11,7 @@ function countof(arr) {
     eight = 0,
     nine = 0;
 
-  for (i = 0; i < arr.length - 1; i++) {
+  for (i = 0; i < arr.length; i++) {
     dig = arr[i];
 
     if (dig === 0) {
@@ -38,6 +36,39 @@ function countof(arr) {
       nine++;
     }
   }
+  let obj = [
+    {
+      price: zero,
+    },
+    {
+      price: one,
+    },
+    {
+      price: two,
+    },
+    {
+      price: three,
+    },
+    {
+      price: four,
+    },
+    {
+      price: five,
+    },
+    {
+      price: six,
+    },
+    {
+      price: seven,
+    },
+    {
+      price: eight,
+    },
+    {
+      price: nine,
+    },
+  ];
+
   if (zero > 0) {
     console.log("0:", zero);
   }
@@ -68,6 +99,15 @@ function countof(arr) {
   if (nine > 0) {
     console.log("9:", nine);
   }
+  let num = 0;
+  let large = [0];
+  for (let k = 0; k < obj.length; k++) {
+    if (large < obj[k].price) {
+      large = obj[k].price;
+      num = k;
+    }
+  }
+  console.log("Most Frequent:", num);
 }
 
 countof(arr);
