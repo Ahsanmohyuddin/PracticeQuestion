@@ -1,12 +1,16 @@
-a = [1, 4, 7, 10, 11];
-b = [2, 3, 8, 9];
+a = [5, 6];
+b = [];
 c = [];
+length = a.length + b.length;
 let d = 0,
   e = 0;
 
 function mergeSorted(a, b) {
-  for (let i = 0; i < 9; i++) {
-    if (a[e] < b[d]) {
+  for (let i = 0; i < length; i++) {
+    if (d >= b.length) {
+      e++;
+      c.push(a[d]);
+    } else if (a[e] < b[d]) {
       c.push(a[e]);
       e++;
     } else {
@@ -16,4 +20,11 @@ function mergeSorted(a, b) {
   }
   console.log(c);
 }
+
 mergeSorted(a, b);
+// if (e >= a.length) {
+//   c.push(b[e]);
+// }
+//   // if (d >= b.length) {
+//   c.push(a[e]);
+// }
