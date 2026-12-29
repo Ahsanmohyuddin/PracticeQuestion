@@ -24,8 +24,8 @@ function printSpiral(matrix) {
     for (let i = top; i <= bottom; i++) {
       result += matrix[i][right] + " ";
     }
-
     right--;
+
     if (top <= bottom) {
       for (let i = right; i >= left; i--) {
         result += matrix[bottom][i] + " ";
@@ -36,7 +36,6 @@ function printSpiral(matrix) {
       for (let i = bottom; i >= top; i--) {
         result += matrix[i][left] + " ";
       }
-
       left++;
     }
   }
