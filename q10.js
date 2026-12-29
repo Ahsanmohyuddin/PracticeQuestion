@@ -1,42 +1,24 @@
 matrix = [
-  [1, 2, 3, 9, 9, 9],
-  [4, 5, 6, 9, 9, 9],
-  [6, 1, 2, 7, 8, 9],
+  [1, 2, 3, 4, 5],
+  [6, 7, 8, 9, 10],
+  [11, 12, 13, 14, 15],
 ];
 
 function printSpiral(matrix) {
-  // for (let i = 0; i < 1; i++) {
-  //   let output = "";
-  //   for (let j = 0; j < matrix[i].length; j++) {
-  //     output += matrix[i][j] + " ";
-  //   }
-  //   console.log(output);
-  // }
-  // for (let i = 1; i < matrix.length; i++) {
-  //   let output1 = "";
-  //   for (let j = matrix[i].length - 1; j < matrix[i].length; j++) {
-  //     output1 += matrix[i][j] + " ";
-  //   }
-  //   console.log(output1);
-  // }
-  // matrix = [
-  //   [1, 2, 3, 9, 9, 9],
-  //   [4, 5, 6, 9, 9, 9],
-  //   [6, 1, 2, 7, 8, 9],
-  // ];
-  for (let i =1; i < 3; i++) {
-    let output2 = "";
-    for (let j = 1; j >= 0; j--) {
-      output2 += matrix[i][j] + " ";
-    }
-    console.log(output2);
+  // row = matrix.length;
+  // colum = matrix[0].length;
+  console.log(colum);
+  let top = 0,
+    bottom = 2,
+    right =4 ,
+    left = 0;
+  result = "";
+
+  for (let j = 0; j < right; j++) {
+    result += matrix[top][j] + " ";
   }
-  // for (let i = 1; i < 2; i++) {
-  //   let output3 = "";
-  //   for (let j = 0; j < 2; j++) {
-  //     output3 += matrix[i][j] + " ";
-  //   }
-  //   console.log(output3);
-  // }
+  console.log(result, bottom);
+  top++;
 }
+
 printSpiral(matrix);
