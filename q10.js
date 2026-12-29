@@ -5,20 +5,23 @@ matrix = [
 ];
 
 function printSpiral(matrix) {
-  // row = matrix.length;
-  // colum = matrix[0].length;
+  row = matrix.length;
+  colum = matrix[0].length;
   console.log(colum);
   let top = 0,
-    bottom = 2,
-    right =4 ,
+    bottom = row - 1,
+    right = colum - 1,
     left = 0;
   result = "";
 
-  for (let j = 0; j < right; j++) {
-    result += matrix[top][j] + " ";
+  for (let i = left; i <= right; i++) {
+    result += matrix[top][i] + " ";
   }
-  console.log(result, bottom);
   top++;
+  console.log(result);
+  for (let i = top; i <= bottom; i++) {
+    result += matrix[i][right] + " ";
+  }
+  console.log(result);
 }
-
 printSpiral(matrix);
